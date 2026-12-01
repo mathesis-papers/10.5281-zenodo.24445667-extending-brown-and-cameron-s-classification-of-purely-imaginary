@@ -19,9 +19,9 @@
   "sha256": {
     "CHANGELOG.md": "9b70bf2153b86a9cbff935abdf8e843d29ed47f53873881d083f20306a12c4c3",
     "CITATION.cff": "3ae6b58e7e925d505dec3ee2562e2bdb72fa991b9ceea9d7f0933ae884f7ec1d",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "da8cc30836ddcfecc546acddd718c93551d6607709da1c2cf2d666c42eeb6114",
+    "README.md": "788f949761aa303986fbb5d800c25f6d849e337e53407dd8417d375a0a91e144",
     "formalization/nodes.json": "99135a5f323d2c202e57f1d847fcc6658c2208b4b51a291f1b3d20caeb2b6c2a",
     "manuscript/irrational-independence-roots/README.md": "5e8b7b396e101cf1658381c08c960301aa99f186db736b7ac1c0130a0f034590",
     "manuscript/irrational-independence-roots/metadata.json": "1df81aa8fed59f550a3c0d92a368989addd0dc443a0bb0bd5a4f488671a3a744",
@@ -32,5 +32,5 @@
     "paper.pdf": "8b36f6dbab083efde142613d96bee54c63fcf16d1b5162c942241db719c4966b",
     "source.archive": "0c52badcb3542d61f02154a71f6ba20bfb61b10d9118ac2da7cd2641d6e2ec2a"
   },
-  "snapshot_identity": "5d17c6faaa888d4844ad879986ccead752a34bb80fbf374648c53d967c652b65"
+  "snapshot_identity": "ca6234c5e1e005a0d44d6c9dd5b200d0614e85f6a8c59fc4eef7c6e7ab4d89dc"
 }
